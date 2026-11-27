@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fixity EDX – Non-IT training, upskilling & placement support</title>
+<meta name="description" content="Build job-ready customer support and sales support skills with Fixity EDX. Book a free career counselling session.">
+<meta property="og:title" content="Fixity EDX – Your degree opens doors. We help you get hired.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#181b4b; --navy-2:#23276a; --amber:#f4af1b; --amber-d:#d99708;
+  --bg:#fbfaf6; --surface:#fff; --text:#1c1f3a; --muted:#5b5f7e; --line:#e4e4ee;
+  --tint-a:#fdf3d6; --tint-b:#eaf5da; --tint-c:#fbe4ef; --err:#c62828; --ok:#1b7f4b;
+  --section-warm:#fff8e8; --section-white:#fff;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1130; --surface:#1a1d4d; --text:#eceefb; --muted:#aab0d6; --line:#2e3278;
+  --tint-a:#2a2a4f; --tint-b:#1f3a3a; --tint-c:#3a2547;}}
+:root[data-theme="dark"]{--bg:#0f1130;--surface:#1a1d4d;--text:#eceefb;--muted:#aab0d6;--line:#2e3278;--tint-a:#2a2a4f;--tint-b:#1f3a3a;--tint-c:#3a2547}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:900;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:#fff}}
+:root[data-theme="dark"] h2{color:#fff}
+p{margin:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.lede{color:var(--muted);font-size:1.08rem;max-width:56ch;margin-top:12px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:700 1rem Roboto,sans-serif;padding:14px 26px;border-radius:12px;background:var(--amber);color:var(--navy);text-decoration:none;transition:background .2s,transform .15s}
+.btn:hover{background:var(--amber-d)} .btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+
+/* header */
+header{position:relative;z-index:2;background:var(--navy);color:#fff;padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:1.35rem;letter-spacing:.02em}
+.logo span{font-weight:700;white-space:nowrap}
+.logo-mark{width:34px;height:34px;background:var(--amber);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center;color:var(--navy);font-weight:900;font-size:.95rem}
+.logo img{display:block;width:52px;height:52px;object-fit:contain;border-radius:50%}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:500;opacity:.9} nav a:hover{opacity:1;color:var(--amber)}
+.nav .btn{padding:10px 18px;font-size:.92rem;white-space:nowrap}
+@media(max-width:860px){nav{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(ellipse at 82% 18%,rgba(90,119,224,.42),transparent 36%),linear-gradient(125deg,#101638 0%,#1b2460 52%,#202e78 100%);color:#fff;position:relative;isolation:isolate;overflow:hidden;padding:64px 0 84px}
+.hero::before,.hero::after{content:"";position:absolute;pointer-events:none;z-index:-1}
+.hero::before{inset:0;background-image:radial-gradient(rgba(255,255,255,.16) .8px,transparent .8px);background-size:24px 24px;opacity:.2;mask-image:linear-gradient(90deg,transparent 30%,#000)}
+.hero::after{width:560px;height:560px;right:-180px;top:-180px;border:1px solid rgba(255,255,255,.16);border-radius:50%;box-shadow:0 0 0 42px rgba(255,255,255,.035),0 0 0 88px rgba(255,255,255,.025)}
+.hex{position:absolute;pointer-events:none;z-index:-1;border-radius:50%}
+.hex.a{width:440px;height:440px;right:-120px;bottom:-220px;background:radial-gradient(circle,rgba(244,175,27,.2),transparent 68%)}
+.hex.b{width:180px;height:180px;left:-110px;top:8%;background:rgba(83,111,221,.24);filter:blur(2px)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.badge{display:inline-block;background:rgba(244,175,27,.16);color:var(--amber);border:1px solid rgba(244,175,27,.5);padding:6px 14px;border-radius:99px;font-weight:500;font-size:.9rem}
+.hero h1{font-size:clamp(2.2rem,5vw,3.7rem);margin:18px 0 16px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .sub{font-size:1.15rem;opacity:.88;max-width:48ch}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.pill{padding:9px 18px;border-radius:10px;font-weight:700;color:#fff}
+.pill.p1{background:#7a45b5}.pill.p2{background:#4aa3d8}.pill.p3{background:var(--amber);color:var(--navy)}
+.proof{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.92rem;opacity:.85;margin-top:8px}
+.proof span::before{content:"✓ ";color:var(--amber);font-weight:700}
+
+/* form */
+.card-form{width:100%;min-width:0;background:#fff8e8;color:#1c1f3a;border-radius:22px;padding:30px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);border-top:6px solid var(--amber)}
+.card-form h2{font-size:1.5rem;color:#181b4b}
+:root:not([data-theme="light"]) .card-form h2{color:#181b4b}
+.card-form .hint{color:#5b5f7e;font-size:.95rem;margin:6px 0 18px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.row>*{min-width:0}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
+.field label{font-size:.88rem;font-weight:500;color:#1c1f3a}
+.field input,.field select{font:inherit;padding:12px 13px;border-radius:10px;border:1.5px solid #d8d8e2;background:#fff;color:#1c1f3a;width:100%}
+.field input::placeholder{color:#777b91;opacity:1}
+.field input:focus,.field select:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(244,175,27,.3)}
+.field.bad input,.field.bad select{border-color:var(--err)}
+.err{color:var(--err);font-size:.8rem;min-height:0;display:none}
+.field.bad .err{display:block}
+.role-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.field[hidden]{display:none}
+.field-label{font-size:.88rem;font-weight:500}
+.role-choice{display:flex;align-items:flex-start;gap:8px;padding:10px;border:1px solid #d8d8e2;border-radius:9px;background:#fff;font-size:.88rem;line-height:1.35;cursor:pointer}
+.role-choice input{width:17px;height:17px;flex:none;margin:1px 0 0;accent-color:var(--amber)}
+.field.bad .role-choice{border-color:var(--err)}
+@media(max-width:420px){.role-options{grid-template-columns:1fr}}
+.phone{display:flex}.phone span{display:grid;place-items:center;padding:0 12px;background:var(--line);border-radius:10px 0 0 10px;font-weight:500;color:var(--text)}
+.phone input{border-radius:0 10px 10px 0}
+.consent{display:flex;gap:10px;font-size:.84rem;color:#5b5f7e;align-items:flex-start;margin-bottom:16px}
+.consent input{margin-top:3px;accent-color:var(--amber);width:18px;height:18px;flex:none}
+.hp{position:absolute;left:-9999px;opacity:0}
+.card-form .btn{width:100%;font-size:1.05rem}
+.btn[disabled]{opacity:.7;cursor:wait}
+.spin{width:16px;height:16px;border:3px solid var(--navy);border-top-color:transparent;border-radius:50%;animation:s .7s linear infinite;display:none}
+.btn.busy .spin{display:inline-block}@keyframes s{to{transform:rotate(360deg)}}
+.msg{display:none;margin-top:14px;padding:12px 14px;border-radius:10px;font-size:.93rem}
+.msg.show{display:block}.msg.ok{background:#e3f6ec;color:var(--ok)}.msg.no{background:#fdeaea;color:var(--err)}
+.success{display:none;text-align:center;padding:26px 6px}
+.success .tick{width:64px;height:64px;border-radius:50%;background:var(--amber);color:var(--navy);display:grid;place-items:center;font-size:2rem;font-weight:900;margin:0 auto 14px}
+.done form{display:none}.done .success{display:block}
+
+/* trust */
+.trust{padding:28px 0;background:var(--section-warm);color:#1c1f3a;border-bottom:1px solid var(--line)}
+.trust .wrap{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.trust p{font-weight:700;color:#5b5f7e;margin:0;text-align:center}
+.trust-logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 14px;width:100%}
+.chip{border:1.5px solid var(--line);border-radius:10px;padding:8px 16px;font-weight:700;color:var(--navy);background:var(--bg);font-size:.92rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip{color:#fff}}
+
+/* audience */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.who{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:22px}
+.who,.track{color:var(--text)}
+.ico{display:none}
+.who h3{font-size:1.1rem;margin-bottom:4px;color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .who h3{color:#fff}}
+.who p{color:var(--muted);font-size:.95rem}
+
+/* stats */
+.stats{background:var(--navy);color:#fff}
+.stats h2{color:#fff}
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.stat{min-width:0;border-radius:16px;padding:28px 18px;text-align:center}
+.stat b{display:block;font-size:clamp(2rem,4vw,2.9rem);font-weight:900;line-height:1.1}
+.stat:nth-child(1){background:#7a45b5}.stat:nth-child(2){background:#4aa3d8}.stat:nth-child(3){background:#f4a11b}.stat:nth-child(4){background:#5cb82e}
+
+/* tracks */
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}
+.track{background:var(--surface);border:1.5px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.thead{padding:26px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff}
+.thead .ico{width:58px;height:58px;font-size:1.6rem}
+.thead h3{font-size:1.4rem}.thead p{opacity:.85;font-size:.95rem;margin-top:4px}
+.tbody{padding:24px 26px;flex:1}
+.tbody h4{margin:0 0 10px;font-size:.95rem;color:var(--amber-d)}
+.tbody ul{margin:0 0 20px;padding-left:20px}.tbody li{margin-bottom:6px}
+.roles{display:flex;flex-wrap:wrap;gap:8px}
+.roles span{background:var(--tint-a);padding:6px 12px;border-radius:99px;font-size:.87rem;font-weight:500}
+.track .btn{margin:0 26px 26px}
+
+/* path */
+.path{background:var(--tint-a)}
+.section-warm{background:var(--section-warm);color:#1c1f3a}
+.section-white{background:var(--section-white);color:#1c1f3a}
+.section-warm h2,.section-white h2{color:var(--navy)}
+.section-warm .lede,.section-white .lede{color:#5b5f7e}
+:root:not([data-theme="light"]) .section-warm h2,
+:root:not([data-theme="light"]) .section-white h2{color:var(--navy)}
+:root:not([data-theme="light"]) .section-warm .ready h2{color:var(--amber)}
+main > section:not(.hero) h2{text-align:center;text-transform:capitalize}
+main > section:not(.hero) .wrap > .lede{margin-left:auto;margin-right:auto;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:38px;position:relative}
+.steps::before{content:"";position:absolute;z-index:0;top:27px;left:10%;right:10%;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--amber),#ffd96b);transform:scaleX(0);transform-origin:left;opacity:.9}
+.steps.is-visible::before{animation:timeline-progress 2s .15s ease-out forwards}
+.step{text-align:center;padding:0 8px;position:relative;z-index:1}
+.step-number{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#fff;border:3px solid var(--amber);margin:0 auto 14px;font-weight:900;font-size:1.2rem;color:#181b4b;box-shadow:0 0 0 7px var(--section-white);transform:scale(.75)}
+.steps.is-visible .step-number{animation:timeline-node .45s ease-out forwards;animation-delay:calc(.2s + var(--step-index,0)*.3s)}
+.step:nth-child(1){--step-index:0}.step:nth-child(2){--step-index:1}.step:nth-child(3){--step-index:2}.step:nth-child(4){--step-index:3}.step:nth-child(5){--step-index:4}
+.step:last-child .step-number{background:var(--navy);color:var(--amber)}
+.step b{display:block;font-size:1.05rem;color:var(--navy)}
+.step p{color:var(--muted);font-size:.9rem;margin-top:4px}
+@keyframes timeline-progress{to{transform:scaleX(1)}}
+@keyframes timeline-node{to{transform:scale(1)}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .step b{color:#fff}}
+:root:not([data-theme="light"]) .section-white .step b,
+:root:not([data-theme="light"]) .section-white .step:not(:last-child) .step-number{color:var(--navy)}
+:root:not([data-theme="light"]) .section-white .step:last-child .step-number{color:var(--amber)}
+
+/* readiness */
+.ready{background:linear-gradient(135deg,#181b4b,#242e70);color:#fff;border-radius:24px;padding:44px}
+.ready h2{color:var(--amber)}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.rgrid div{display:flex;align-items:center;min-height:74px;padding:18px 20px;border:1px solid rgba(255,255,255,.24);border-radius:12px;background:rgba(255,255,255,.09);color:#fff;font-weight:600;line-height:1.45}
+
+/* colleges + impact verticals */
+.vert{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.vert div{border-radius:16px;padding:22px;color:#1c1f3a}
+.vert div:nth-child(1){background:#fdf3d6}.vert div:nth-child(2){background:#eaf5da}.vert div:nth-child(3){background:#fbe4ef}.vert div:nth-child(4){background:#fdf3d6}
+.vert h3{font-size:1.1rem;margin-bottom:6px}.vert p{font-size:.92rem}
+.logos{overflow:hidden;margin-top:30px;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.logos-track{display:flex;width:max-content;animation:logos-scroll 28s linear infinite}
+.logos:hover .logos-track,.logos:focus-within .logos-track,.logos-track.is-paused{animation-play-state:paused}
+.logos-group{display:flex;flex:none;gap:12px;padding-right:12px}
+.logo-ph{flex:none;width:160px;height:76px;border:1.5px solid var(--line);border-radius:12px;display:grid;place-items:center;font-size:.82rem;font-weight:600;color:var(--muted);text-align:center;padding:8px;background:var(--surface)}
+@keyframes logos-scroll{to{transform:translateX(-50%)}}
+
+/* cta */
+.cta{background:var(--amber);color:var(--navy);text-align:center;border-radius:26px;padding:56px 24px}
+.cta h2{color:var(--navy)!important}
+.shift{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;margin:22px 0 28px;font:600 1.15rem Poppins,sans-serif}
+.shift span{background:#fff;padding:12px 22px;border-radius:12px}.shift span:last-child{background:var(--navy);color:#fff}
+.cta .btn{background:var(--navy);color:#fff}.cta .btn:hover{background:#0f1130}
+
+footer{background:var(--navy);color:#dfe2fa;padding:46px 0 30px;margin-top:0}
+.fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+footer a{text-decoration:none}footer a:hover{color:var(--amber)}
+footer .small{font-size:.85rem;opacity:.7;margin-top:30px;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
+.sticky{display:none}
+.floating-nav{position:fixed;right:20px;bottom:20px;z-index:60;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s}
+.floating-nav.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+.floating-nav-toggle{display:grid;place-items:center;width:60px;height:60px;padding:4px;border:2px solid var(--amber);border-radius:50%;background:#fff;box-shadow:0 6px 22px rgba(0,0,0,.25);cursor:pointer}
+.floating-nav-toggle img{display:block;width:100%;height:100%;object-fit:contain;border-radius:50%}
+.floating-nav-menu{position:absolute;right:0;bottom:72px;width:max-content;min-width:190px;display:grid;gap:4px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.floating-nav-menu[hidden]{display:none}
+.floating-nav-menu a{padding:9px 12px;border-radius:8px;color:#181b4b;text-decoration:none;font-weight:500}
+.floating-nav-menu a:hover,.floating-nav-menu a:focus-visible{background:#fff4d6}
+
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .grid3,.vert{grid-template-columns:1fr 1fr}.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tracks{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:22px;padding-left:4px}
+  .steps::before{top:28px;bottom:28px;left:27px;right:auto;width:4px;height:auto;transform:scaleY(0);transform-origin:top}
+  .steps.is-visible::before{animation:timeline-progress-vertical 2s .15s ease-out forwards}
+  .step{text-align:left;display:grid;grid-template-columns:56px 1fr;gap:0 16px;align-items:center}
+  .step-number{margin:0;grid-row:span 2;box-shadow:0 0 0 7px var(--section-white)}
+  .steps.is-visible .step-number{animation-delay:calc(.2s + var(--step-index,0)*.3s)}
+  .rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.rgrid div{border:1px solid rgba(255,255,255,.24)!important}
+}
+@keyframes timeline-progress-vertical{to{transform:scaleY(1)}}
+@media(max-width:620px){
+  section{padding:52px 0}.row,.grid3,.vert,.rgrid{grid-template-columns:1fr}
+  .card-form{padding:22px}.ready{padding:28px 20px}
+  .nav{gap:8px}.nav .logo{gap:7px;font-size:1.02rem}.logo img{width:42px;height:42px}
+  .nav .btn{font-size:.8rem;padding:10px 11px}
+  .hero{padding-top:46px}.hero-grid{gap:28px}
+  .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--navy);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));gap:10px}
+  .sticky a{flex:1;text-align:center;padding:12px;border-radius:10px;font-weight:700;text-decoration:none;background:var(--amber);color:var(--navy)}
+  .floating-nav{right:16px;bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:380px){
+  .wrap{width:calc(100% - 28px)}
+  .nav .logo{font-size:.9rem}.logo img{width:36px;height:36px}
+  .nav .btn{font-size:.74rem;padding:9px}
+  .card-form{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .steps::before{transform:none}
+  .step-number{transform:none}
+  .logos{overflow-x:auto;mask-image:none}
+  .logos-track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Fixity EDX home">
+      <img src="image.png" alt="Fixity EDX — Skill Matters">
+      <span>Fixity EDX</span>
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#tracks">Career tracks</a></li><li><a href="#path">How it works</a></li>
+      <li><a href="#placement">Placement support</a></li><li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <a class="btn" href="#register">Book free session</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:84px">
+  <i class="hex a"></i><i class="hex b"></i>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">Non-IT training, upskilling &amp; placement</span>
+      <h1>Your degree opens doors. <em>Fixity EDX helps you get hired.</em></h1>
+      <p class="sub">You don’t need an IT background to build a strong career. Learn practical customer support and sales skills, then step into interviews with placement support.</p>
+      <div class="pills"><span class="pill p1">Learn</span><span class="pill p2">Upskill</span><span class="pill p3">Get placed</span></div>
+      <div class="proof"><span>NSDC training partner</span><span>Google channel partner</span><span>CMMI Level 3</span><span>ISO 9001:2015</span></div>
+    </div>
+
+    <div class="card-form" id="register">
+      <div id="formView">
+        <h2>Book a free career counselling session</h2>
+        <p class="hint">Takes under a minute. Our team will reach out to help plan your next step.</p>
+        <form id="reg" novalidate>
+          <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your full name" required><span class="err">Enter your full name.</span></div>
+          <div class="row">
+            <div class="field"><label for="phone">Mobile number</label><div class="phone"><span>+91</span><input id="phone" name="phone" inputmode="numeric" maxlength="10" autocomplete="tel-national" placeholder="10-digit number" required></div><span class="err">Enter a valid 10-digit mobile number.</span></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="err">Enter a valid email address.</span></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="qual">Highest qualification</label><select id="qual" name="qualification" required><option value="">Choose your qualification</option><option>Diploma</option><option>Degree (BA / BCom / BSc / BBA etc.)</option><option>B.Tech / B.E.</option><option>Postgraduate</option><option>Other</option></select><span class="err">Select your qualification.</span></div>
+            <div class="field"><label for="year">Passing year</label><select id="year" name="year" required><option value="">Choose your passing year</option><option>Final year (studying)</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022 or earlier</option></select><span class="err">Select your passing year.</span></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="city">City</label><input id="city" name="city" autocomplete="address-level2" placeholder="Enter your city" required><span class="err">Enter your city.</span></div>
+            <div class="field"><label for="track">Track you’re interested in</label><select id="track" name="track" required><option value="">Choose a track</option><option>Customer Support Professional</option><option>Sales Support Professional</option><option>Not sure yet</option></select><span class="err">Choose a track.</span></div>
+          </div>
+          <div class="field" id="rolesField" hidden>
+            <span class="field-label" id="rolesLabel">Roles you’re interested in (select all that apply)</span>
+            <div class="role-options" id="roleOptions" role="group" aria-labelledby="rolesLabel"></div>
+            <span class="err">Select at least one role for your chosen track.</span>
+          </div>
+          <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="consent"><input type="checkbox" id="consent" required><span>I agree that Fixity EDX may contact me by email about this session.</span></label>
+          <button class="btn" id="submit" type="submit"><i class="spin"></i><span id="btnTxt">Book my free session</span></button>
+          <div class="msg" id="msg" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+      <div class="success" id="success" role="status">
+        <div class="tick">✓</div>
+        <h2 id="thanks">Thank you!</h2>
+        <p class="hint">Your request has been submitted. Our team will contact you shortly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap">
+  <p>Recognised and certified by</p>
+  <div class="trust-logos" aria-label="Recognitions and certifications">
+    <span class="chip">NSDC</span><span class="chip">AICTE</span><span class="chip">APSCHE</span><span class="chip">NASSCOM</span><span class="chip">FutureSkills Prime</span><span class="chip">Wadhwani Foundation</span><span class="chip">Skill AP</span><span class="chip">Google Channel Partner</span>
+  </div>
+</div></div>
+
+<section class="section-white">
+  <div class="wrap">
+    <h2>Built for people with a degree and big plans</h2>
+    <p class="lede">You’ve done the studying. Now build the skills employers look for.</p>
+    <div class="grid3">
+      <div class="who"><h3>Fresh graduates</h3><p>Start your first professional role with confidence.</p></div>
+      <div class="who"><h3>Final-year students</h3><p>Prepare for campus placements and job interviews.</p></div>
+      <div class="who"><h3>Job seekers</h3><p>Upgrade your skills and improve employability.</p></div>
+      <div class="who"><h3>Career switchers</h3><p>Move into customer support or sales-support roles.</p></div>
+      <div class="who"><h3>Non-IT background</h3><p>Build a career without coding or technical experience.</p></div>
+      <div class="who"><h3>Ambitious learners</h3><p>Gain practical, workplace-ready communication skills.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <h2>Our impact so far</h2>
+    <div class="sgrid">
+      <div class="stat"><b data-n="100000" data-s="+">1,00,000+</b>Students impacted</div>
+      <div class="stat"><b data-n="100" data-s="+">100+</b>Partner colleges</div>
+      <div class="stat"><b data-n="1000" data-s="+">1,000+</b>Projects delivered</div>
+      <div class="stat"><b data-n="5" data-s="+">5+</b>Countries upskilled</div>
+    </div>
+  </div>
+</section>
+
+<section class="section-warm" id="tracks">
+  <div class="wrap">
+    <h2>Choose your career track</h2>
+    <p class="lede">Two focused pathways, practical training, better career opportunities.</p>
+    <div class="tracks">
+      <article class="track">
+        <div class="thead"><div><h3>Customer Support Professional</h3><p>Prepare for customer service, BPO, CRM and client-support roles.</p></div></div>
+        <div class="tbody">
+          <h4>Key skills</h4>
+          <ul><li>Professional communication &amp; spoken English</li><li>Customer handling &amp; complaint resolution</li><li>Active listening &amp; empathy</li><li>Phone, email &amp; chat etiquette</li><li>CRM basics &amp; support workflows</li><li>Workplace confidence &amp; professionalism</li></ul>
+          <h4>Career roles</h4>
+          <div class="roles"><span>Customer Support Executive</span><span>BPO Associate</span><span>CRM Executive</span><span>Call Centre Executive</span></div>
+        </div>
+        <a class="btn" href="#register" data-track="Customer Support Professional">Choose this track</a>
+      </article>
+      <article class="track">
+        <div class="thead"><div><h3>Sales Support Professional</h3><p>Prepare for sales support, telecalling, lead generation and inside-sales roles.</p></div></div>
+        <div class="tbody">
+          <h4>Key skills</h4>
+          <ul><li>Sales fundamentals &amp; product knowledge</li><li>Lead generation &amp; follow-ups</li><li>Customer needs identification</li><li>Objection handling &amp; closing techniques</li><li>Telecalling scripts &amp; sales pitch practice</li><li>CRM basics &amp; sales reporting</li></ul>
+          <h4>Career roles</h4>
+          <div class="roles"><span>Sales Support Executive</span><span>Telecaller</span><span>Inside Sales Associate</span><span>Lead Generation Executive</span><span>Retail Sales Associate</span></div>
+        </div>
+        <a class="btn" href="#register" data-track="Sales Support Professional">Choose this track</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="path section-white" id="path">
+  <div class="wrap">
+    <h2>Your Path To Placement</h2>
+    <div class="steps">
+      <div class="step"><span class="step-number" aria-hidden="true">1</span><b>Enrol</b><p>Choose Customer Support or Sales Support.</p></div>
+      <div class="step"><span class="step-number" aria-hidden="true">2</span><b>Learn</b><p>Attend practical, role-based training.</p></div>
+      <div class="step"><span class="step-number" aria-hidden="true">3</span><b>Practise</b><p>Build communication and job-ready skills.</p></div>
+      <div class="step"><span class="step-number" aria-hidden="true">4</span><b>Prepare</b><p>Create your resume and practise interviews.</p></div>
+      <div class="step"><span class="step-number" aria-hidden="true">5</span><b>Get hired</b><p>Attend recruitment drives with placement support.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-warm" id="placement">
+  <div class="wrap">
+    <div class="ready">
+      <h2>Placement readiness includes</h2>
+      <div class="rgrid">
+        <div>Resume &amp; LinkedIn profile building</div>
+        <div>Career &amp; communication skills</div>
+        <div>Real workplace exposure</div>
+        <div>Mock interviews</div>
+        <div>Placement support</div>
+        <div>Job roles in customer &amp; sales</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-white" id="partners" style="padding-top:0">
+  <div class="wrap">
+    <h2>Trusted by 100+ colleges and partners</h2>
+    <p class="lede">We work with colleges, government programmes, corporates and CSR partners.</p>
+    <div class="vert">
+      <div><h3>Colleges</h3><p>Academic programmes, structured CRT, interview performance and certifications.</p></div>
+      <div><h3>Government</h3><p>Institutional skill development and project implementation.</p></div>
+      <div><h3>Corporate</h3><p>Role-based workforce development and upskilling.</p></div>
+      <div><h3>CSR</h3><p>Large-scale, employability-oriented skilling initiatives.</p></div>
+    </div>
+    <!-- Replace placeholders with partner logos you supply -->
+    <div class="logos" aria-label="Partner college logos">
+      <div class="logos-track">
+        <div class="logos-group">
+          <div class="logo-ph">College logo</div><div class="logo-ph">College logo</div><div class="logo-ph">College logo</div><div class="logo-ph">College logo</div><div class="logo-ph">College logo</div><div class="logo-ph">100+ more colleges</div>
+        </div>
+        <div class="logos-group" aria-hidden="true">
+          <div class="logo-ph">College logo</div><div class="logo-ph">College logo</div><div class="logo-ph">College logo</div><div class="logo-ph">College logo</div><div class="logo-ph">College logo</div><div class="logo-ph">100+ more colleges</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-warm" style="padding:40px 0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>You don’t need an IT background to build a strong career.</h2>
+      <div class="shift"><span>“I have a degree”</span>»<span>“I am job-ready”</span></div>
+      <a class="btn" href="#register">Book a free counselling session</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="logo" href="#top" aria-label="Fixity EDX home"><img src="image.png" alt="Fixity EDX — Skill Matters"><span>Fixity EDX</span></a><p style="margin-top:10px">Skill matters.</p></div>
+      <div><b>Email</b><br><a href="mailto:contacts@fixityedx.com">contacts@fixityedx.com</a></div>
+      <div><b>Website</b><br><a href="https://www.fixityedx.com">www.fixityedx.com</a></div>
+      <div><b>Presence</b><br>USA · India · Mexico</div>
+    </div>
+    <p class="small">© 2026 Fixity EDX. All rights reserved. · <a href="#">Privacy policy</a> · <a href="#">Terms</a></p>
+  </div>
+</footer>
+
+<div class="floating-nav" id="floatingNav">
+  <nav class="floating-nav-menu" id="floatingNavMenu" aria-label="Page sections" hidden>
+    <a href="#top">Home</a>
+    <a href="#register">Register</a>
+    <a href="#tracks">Career Tracks</a>
+    <a href="#path">Your Path</a>
+    <a href="#placement">Placement Support</a>
+    <a href="#partners">College Partners</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="floating-nav-toggle" type="button" aria-label="Open section navigation" aria-expanded="false" aria-controls="floatingNavMenu">
+    <img src="image.png" alt="">
+  </button>
+</div>
+<div class="sticky"><a href="#register">Book free session</a></div>
+
+<script>
+// Paste the deployed Apps Script web app URL here before accepting form submissions.
+const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbkKV0tTLOkzGitjyIh3MbnN-LRP-4aENWCQ5h2SmOoi2Koq-e3rrEqsfyhQgKoCNnk/exec";
+// ===== ANALYTICS SLOT: add Google Analytics / Meta Pixel here; fire your form_submit event in onSuccess() =====
+
+const $ = s => document.querySelector(s);
+const form = $("#reg");
+
+const floatingNav = $("#floatingNav");
+const floatingNavToggle = $(".floating-nav-toggle");
+const floatingNavMenu = $("#floatingNavMenu");
+function updateFloatingNav(){
+  floatingNav.classList.toggle("is-visible", window.scrollY > 0);
+}
+window.addEventListener("scroll", updateFloatingNav, { passive: true });
+updateFloatingNav();
+floatingNavToggle.addEventListener("click", () => {
+  const isOpen = floatingNavToggle.getAttribute("aria-expanded") === "true";
+  floatingNavToggle.setAttribute("aria-expanded", String(!isOpen));
+  floatingNavToggle.setAttribute("aria-label", isOpen ? "Open section navigation" : "Close section navigation");
+  floatingNavMenu.hidden = isOpen;
+});
+floatingNavMenu.addEventListener("click", event => {
+  if (!event.target.closest("a")) return;
+  floatingNavMenu.hidden = true;
+  floatingNavToggle.setAttribute("aria-expanded", "false");
+  floatingNavToggle.setAttribute("aria-label", "Open section navigation");
+});
+document.addEventListener("keydown", event => {
+  if (event.key !== "Escape" || floatingNavMenu.hidden) return;
+  floatingNavMenu.hidden = true;
+  floatingNavToggle.setAttribute("aria-expanded", "false");
+  floatingNavToggle.setAttribute("aria-label", "Open section navigation");
+  floatingNavToggle.focus();
+});
+
+const timeline = document.querySelector(".steps");
+if (timeline && "IntersectionObserver" in window){
+  const timelineObserver = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting)) return;
+    timeline.classList.add("is-visible");
+    timelineObserver.disconnect();
+  }, { threshold: .25 });
+  timelineObserver.observe(timeline);
+} else if (timeline) {
+  timeline.classList.add("is-visible");
+}
+
+const roleOptions = {
+  "Customer Support Professional": [
+    "Customer Support Executive", "BPO Associate", "CRM Executive", "Call Centre Executive"
+  ],
+  "Sales Support Professional": [
+    "Sales Support Executive", "Telecaller", "Inside Sales Associate",
+    "Lead Generation Executive", "Retail Sales Associate"
+  ]
+};
+const rolesField = $("#rolesField");
+const roleOptionsContainer = $("#roleOptions");
+function updateRoleOptions(){
+  const options = roleOptions[$("#track").value] || [];
+  rolesField.hidden = options.length === 0;
+  roleOptionsContainer.replaceChildren();
+  options.forEach(role => {
+    const label = document.createElement("label");
+    label.className = "role-choice";
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.name = "roles";
+    checkbox.value = role;
+    label.append(checkbox, document.createTextNode(role));
+    roleOptionsContainer.append(label);
+  });
+  rolesField.classList.remove("bad");
+}
+$("#track").addEventListener("change", updateRoleOptions);
+updateRoleOptions();
+
+// Preselect the chosen track and bring its registration form into view.
+document.querySelectorAll("[data-track]").forEach(link => link.addEventListener("click", event => {
+  event.preventDefault();
+  $("#track").value = link.dataset.track;
+  updateRoleOptions();
+  const register = $("#register");
+  register.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  $("#track").focus({ preventScroll: true });
+}));
+
+// Validation
+const rules = {
+  name: v => v.trim().length >= 2,
+  phone: v => /^[6-9]\d{9}$/.test(v),
+  email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),
+  qual: v => !!v, year: v => !!v, city: v => v.trim().length >= 2, track: v => !!v
+};
+function check(id){
+  const el = $("#" + id), ok = rules[id](el.value);
+  el.closest(".field").classList.toggle("bad", !ok);
+  return ok;
+}
+Object.keys(rules).forEach(id => $("#" + id).addEventListener("blur", () => check(id)));
+function checkRoles(){
+  if (rolesField.hidden) return true;
+  const valid = roleOptionsContainer.querySelectorAll('input[name="roles"]:checked').length > 0;
+  rolesField.classList.toggle("bad", !valid);
+  return valid;
+}
+roleOptionsContainer.addEventListener("change", checkRoles);
+$("#phone").addEventListener("input", e => e.target.value = e.target.value.replace(/\D/g, ""));
+
+function showMsg(text, ok){ const m = $("#msg"); m.textContent = text; m.className = "msg show " + (ok ? "ok" : "no"); }
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const valid = Object.keys(rules).map(check).every(Boolean) && checkRoles();
+  if (!$("#consent").checked){ showMsg("Please tick the consent box so we can contact you.", false); return; }
+  if (!valid){ showMsg("Please fix the highlighted fields.", false); return; }
+  if (form.company_website.value) return; // honeypot: bots only
+
+  const p = new URLSearchParams(location.search);
+  const data = {
+    name: $("#name").value.trim(), phone: "+91" + $("#phone").value, email: $("#email").value.trim(),
+    qualification: $("#qual").value, year: $("#year").value, city: $("#city").value.trim(), track: $("#track").value,
+    roles: [...roleOptionsContainer.querySelectorAll('input[name="roles"]:checked')].map(input => input.value).join(", "),
+    utm_source: p.get("utm_source") || "", utm_medium: p.get("utm_medium") || "", utm_campaign: p.get("utm_campaign") || "",
+    page_url: location.href, submitted_at: new Date().toISOString(),
+    consent: $("#consent").checked ? "Yes" : "No", company_website: form.company_website.value
+  };
+  const btn = $("#submit"); btn.disabled = true; btn.classList.add("busy"); $("#btnTxt").textContent = "Booking…"; $("#msg").className = "msg";
+  try {
+    if (!FORM_ENDPOINT) throw new Error("Apps Script URL is not configured.");
+    await fetch(FORM_ENDPOINT, {
+      method: "POST", mode: "no-cors",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams(data)
+    });
+    onSuccess(data);
+  } catch (err){
+    showMsg(err.message === "Apps Script URL is not configured."
+      ? "The registration form is not connected yet. Please try again later."
+      : "We couldn’t send your request. Check your connection and try again, or email contacts@fixityedx.com.", false);
+  } finally { btn.disabled = false; btn.classList.remove("busy"); $("#btnTxt").textContent = "Book my free session"; }
+});
+function onSuccess(d){
+  $("#thanks").textContent = "Thank you, " + d.name.split(" ")[0] + "!";
+  $("#formView").style.display = "none"; $("#success").style.display = "block";
+  // e.g. gtag('event','form_submit'); fbq('track','Lead');
+}
+
+// Stat count-up (one orchestrated moment)
+const nf = new Intl.NumberFormat("en-IN");
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window){
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return; io.unobserve(en.target);
+    const el = en.target, end = +el.dataset.n, t0 = performance.now();
+    (function tick(t){ const k = Math.min((t - t0) / 1400, 1); el.textContent = nf.format(Math.round(end * (1 - Math.pow(1 - k, 3)))) + el.dataset.s; if (k < 1) requestAnimationFrame(tick); })(t0);
+  }), { threshold: .6 });
+  document.querySelectorAll("[data-n]").forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
